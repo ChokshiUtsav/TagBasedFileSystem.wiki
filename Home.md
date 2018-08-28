@@ -1,6 +1,6 @@
 Welcome to the TagBasedFileSystem wiki!
 
-This is a browser based file system that uses tags to identify files, rather than 
+This is a browser based file system that uses TAGS to identify files.
 
 Tag Based File Systems(TBFS) have clear advantages over Directory Based file system(DBFS) as:
 
